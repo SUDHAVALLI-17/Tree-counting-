@@ -1,0 +1,8 @@
+deepforest==2.1.0
+numpy
+pandas
+matplotlib
+pillow
+rasterio
+# only for: python main.py --full
+datasets
